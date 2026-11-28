@@ -2,8 +2,6 @@
 
 Proyecto final de **Taller de Bases de Datos** (ITSUR, 2026). Aplicación de escritorio en **Python + PySide6** conectada a **MySQL 8** para administrar los préstamos de una biblioteca escolar. Cada ejemplar físico tiene su propio código de barras, y el **lector de código de barras** se usa para consultar, prestar, devolver y dar de alta ejemplares. Las credenciales de los alumnos también se leen con el lector.
 
-No es un punto de venta: no hay ventas ni cobros, solo control de préstamos, ejemplares y alumnos.
-
 ## Qué hace
 
 | Módulo | Qué se puede hacer | Roles |
@@ -63,23 +61,6 @@ El lector escribe el código en el campo que tiene el foco y al final manda un s
 - **Catálogo y Alumnos:** el buscador acepta el ISBN o la credencial escaneados.
 
 Las etiquetas de prueba para imprimir (ejemplares, etiquetas nuevas, credenciales e ISBN) están en [`docs/etiquetas-codigos.pdf`](docs/etiquetas-codigos.pdf). El guion de la demostración y las evidencias está en [`docs/05-evidencias-lector.md`](docs/05-evidencias-lector.md).
-
-## Entregables
-
-| No. | Entregable | Dónde está |
-| --- | --- | --- |
-| 1 | Descripción del problema y justificación | [`docs/01-problema-y-justificacion.md`](docs/01-problema-y-justificacion.md) |
-| 2 | Requerimientos funcionales y no funcionales | [`docs/02-requerimientos.md`](docs/02-requerimientos.md) |
-| 3–4 | Diagrama entidad-relación, modelo relacional y diccionario de datos | [`docs/03-modelo-de-datos.md`](docs/03-modelo-de-datos.md) |
-| 5 | Script para crear la base de datos (tablas, funciones, procedimientos, triggers, vistas y datos) | [`Biblioteca.sql`](Biblioteca.sql) · por partes: [`01_estructura.sql`](src/Logic/Sql_Schema/EstructuraPorPartes/01_estructura.sql) y [`03_datos_prueba.sql`](src/Logic/Sql_Schema/EstructuraPorPartes/03_datos_prueba.sql) |
-| 6 | Script de procedimientos almacenados, funciones y triggers | [`02_programacion.sql`](src/Logic/Sql_Schema/EstructuraPorPartes/02_programacion.sql) |
-| 7 | Script de usuarios, roles y permisos de seguridad | [`04_seguridad.sql`](src/Logic/Sql_Schema/EstructuraPorPartes/04_seguridad.sql) |
-| 8 | Código fuente completo | Este repositorio (`src/`); el trabajo de cada integrante se ve en el historial de commits |
-| 9 | Evidencias del lector de código de barras | [`docs/05-evidencias-lector.md`](docs/05-evidencias-lector.md) y [`docs/etiquetas-codigos.pdf`](docs/etiquetas-codigos.pdf) |
-
-También hay apoyo para la presentación:
-- [`docs/04-trazabilidad-requisitos.md`](docs/04-trazabilidad-requisitos.md): cada requisito de la guía, el objeto de la base que lo cumple y la pantalla donde se ve.
-- [`docs/06-preguntas-de-defensa.md`](docs/06-preguntas-de-defensa.md): preguntas probables sobre el diseño y la implementación, con su respuesta.
 
 ## Objetos de la base de datos
 
